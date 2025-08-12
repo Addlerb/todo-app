@@ -1,0 +1,203 @@
+/* General app styling */
+.App {
+  text-align: center;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+h1 {
+  color: #333;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* Input container */
+.input-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+input[type="text"] {
+  padding: 12px;
+  width: 70%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Buttons */
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.input-container button {
+  background: linear-gradient(45deg, #007bff, #00c4ff);
+  color: white;
+}
+
+.input-container button:hover {
+  background: linear-gradient(45deg, #0056b3, #0096cc);
+}
+
+/* Clear All button */
+.clear-all {
+  background: linear-gradient(45deg, #dc3545, #ff6b6b);
+  color: white;
+  margin-bottom: 20px;
+}
+
+.clear-all:hover {
+  background: linear-gradient(45deg, #b02a37, #d93f4f);
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+}
+
+/* Checkbox and task text */
+li input[type="checkbox"] {
+  margin-right: 15px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+li span {
+  flex-grow: 1;
+  text-align: left;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Completed tasks */
+li.completed span {
+  text-decoration: line-through;
+  color: #888;
+  opacity: 0.7;
+}
+
+/* Delete and Edit buttons */
+li button {
+  background: linear-gradient(45deg, #ff4d4d, #ff8787);
+  color: white;
+  padding: 8px 12px;
+  margin-left: 10px;
+}
+
+li button:hover {
+  background: linear-gradient(45deg, #cc0000, #e63939);
+}
+
+li button.edit {
+  background: linear-gradient(45deg, #28a745, #34c759);
+}
+
+li button.edit:hover {
+  background: linear-gradient(45deg, #1e7e34, #2ba84a);
+}
+
+/* Edit container */
+.edit-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.edit-container input[type="text"] {
+  flex-grow: 1;
+}
+
+.edit-container button {
+  padding: 8px 12px;
+}
+
+.edit-container button:first-of-type {
+  background: linear-gradient(45deg, #28a745, #34c759);
+}
+
+.edit-container button:first-of-type:hover {
+  background: linear-gradient(45deg, #1e7e34, #2ba84a);
+}
+
+.edit-container button:last-of-type {
+  background: linear-gradient(45deg, #6c757d, #adb5bd);
+}
+
+.edit-container button:last-of-type:hover {
+  background: linear-gradient(45deg, #5a6268, #8a9096);
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+  .App {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  input[type="text"] {
+    width: 65%;
+    font-size: 0.9rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+  }
+
+  li {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  .edit-container input[type="text"] {
+    width: 60%;
+  }
+}
